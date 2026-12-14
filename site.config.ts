@@ -10,7 +10,7 @@ export default siteConfig({
 
   // basic site info (required)
   name: process.env.SITE_NAME || '酷小呵笔记|kuhehe.top',
-  domain: process.env.SITE_DOMAIN || 'notes.kuhehe.top',
+  domain: process.env.SITE_DOMAIN || 'note.kuhehe.top',
   author: process.env.SITE_AUTHOR || '酷小呵 kuhehe.top',
 
   // 👉 开启页面ID路由（只有子页面带ID，首页不带）
