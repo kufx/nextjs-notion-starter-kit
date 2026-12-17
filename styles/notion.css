@@ -179,8 +179,6 @@ border-radius: 6px !important;
 @media only screen and (max-width: 600px) {
   .notion-search-button {
     display: inline-flex;
-    transform: scale(0.8);
-    transform-origin: center;
     padding: 3px 5px;
   }
 }
